@@ -83,6 +83,10 @@ source = "../PLUGINS.md"
 target = "content/plugins/_index.md"
 
 [[module.mounts]]
+source = "../.plugins/decision-log/README.md"
+target = "content/plugins/official/decision-log.md"
+
+[[module.mounts]]
 source = "../.plugins/dsd/README.md"
 target = "content/plugins/official/dsd.md"
 

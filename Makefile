@@ -18,6 +18,7 @@ sign-plugins: verify-public-key
 	gpg --batch --yes --local-user $(SIGNING_KEY) --armor --detach-sign --output .plugins/ssg/plugin.md.asc .plugins/ssg/plugin.md
 	gpg --batch --yes --local-user $(SIGNING_KEY) --armor --detach-sign --output .plugins/zen/plugin.md.asc .plugins/zen/plugin.md
 	gpg --batch --yes --local-user $(SIGNING_KEY) --armor --detach-sign --output .plugins/flow/plugin.md.asc .plugins/flow/plugin.md
+	gpg --batch --yes --local-user $(SIGNING_KEY) --armor --detach-sign --output .plugins/decision-log/plugin.md.asc .plugins/decision-log/plugin.md
 
 verify-public-key:
 	gpg --show-keys --with-colons $(PUBLIC_KEY) | grep -q '^fpr:::::::::$(SIGNING_KEY):'

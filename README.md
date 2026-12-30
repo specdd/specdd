@@ -83,6 +83,8 @@ plugins through the SpecDD bootstrap.
 
 Official plugins include:
 
+- [Decision Log](./.plugins/decision-log/README.md) (`decision-log`): keeps a permanent record of project decisions, the
+  alternatives considered, and who decided.
 - [Domain & Solution Design (DSD)](./.plugins/dsd/README.md) (`dsd`): adds Domain Definitions and Solution Designs to
   connect business rules and design decisions with implementation specs.
 - [Flow](./.plugins/flow/README.md) (`flow`): helps deliver complex changes efficiently and reliably through reviewed plans,
